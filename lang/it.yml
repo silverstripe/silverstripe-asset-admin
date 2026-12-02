@@ -32,6 +32,8 @@ it:
     CreatePermissionDenied: 'Non hai il permesso di aggiungere file'
     CurrentFolderOnly: 'Restringere alla cartella corrente e alle sue sottocartelle?'
     DELETE_BUTTON: Elimina
+    EDIT_IMAGE_IN_FLIGHT: 'Una modifica di questa immagine è già in corso'
+    EDIT_IMAGE_NOT_RASTER: "Questo file non è un'immagine raster editabile"
     Eager: Classico
     ErrorItemPermissionDenied: 'Non hai il permesso di modificare {ObjectTitle}'
     ErrorNotFound: '{Type} non può essere trovato'
@@ -88,6 +90,7 @@ it:
     VIEWERMEMBERS: 'Utenti Visualizzatori'
   SilverStripe\AssetAdmin\Forms\FileFormFactory:
     DOWNLOAD_FILE: 'Scaricamento file'
+    EDIT_IMAGE: 'Modifica immagine'
     INSERT_LINK: 'Collegamento al file'
     LINKDESCR: 'Descrizione del collegamento'
     LINKOPENNEWWIN: 'Apri in una nuova finestra/scheda'
@@ -131,6 +134,9 @@ it:
       many: 'Il file "{file}" è usato in {count} posti.'
       one: 'Il file "{file}" è usato in {count} posto.'
       other: 'Il file "{file}" è usato in {count} posti.'
+  SilverStripe\AssetAdmin\Model\ImageEditor:
+    RESIZE_TOO_LARGE: "Non può essere più grande dell'immagine ritagliata ({width} x {height})"
+    SOURCE_TOO_LARGE: 'Supera il limite di {limit} megapixel (larghezza x altezza)'
   SilverStripe\CMS\Search\SearchForm:
     FILTERDATEFROM: Da
     FILTERDATETO: A
