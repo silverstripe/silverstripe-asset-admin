@@ -1,7 +1,9 @@
 nl:
   AssetAdmin:
     INSERT_FILE: 'Bestand invoegen'
-    OWNER_WARNING: 'Bestand "{file}" wordt gebruikt op {count} plek|Bestand "{file}" wordt gebruikt op {count} plekken'
+    OWNER_WARNING:
+      one: 'Bestand "{file}" wordt op {count} plek gebruikt.'
+      other: 'Bestand "{file}" wordt op {count} plekken gebruikt.'
     UPDATE_FILE: 'Bestand aanpassen'
   SilverStripe\Admin\FileStatusIcon:
     ACCESS_RESTRICTED: 'Toegang beperkt'
@@ -26,8 +28,10 @@ nl:
     CREATED: 'Voor het eerst opslagen op'
     Caption: Onderschrift
     CreatePermissionDenied: 'U heeft geen rechten om bestanden toe te voegen'
-    CurrentFolderOnly: 'Alleen toepassen op huidige map en de onderliggende mappen?'
+    CurrentFolderOnly: 'Doorzoek alleen huidige en onderliggende mappen'
     DELETE_BUTTON: Verwijderen
+    EDIT_IMAGE_IN_FLIGHT: 'Er wordt al een bewerking voor deze afbeelding uitgevoerd.'
+    EDIT_IMAGE_NOT_RASTER: 'Dit bestand is geen bewerkbare rasterafbeelding.'
     ErrorItemPermissionDenied: 'U heeft niet genoeg rechten om {ObjectTitle} aan te passen'
     ErrorNotFound: '{Type} niet gevonden'
     FILE_NOT_FOUND: 'Bestand niet gevonden'
@@ -83,6 +87,7 @@ nl:
     VIEWERMEMBERS: Bekijkers
   SilverStripe\AssetAdmin\Forms\FileFormFactory:
     DOWNLOAD_FILE: 'Download bestand'
+    EDIT_IMAGE: 'Bewerk afbeelding'
     INSERT_LINK: 'Link naar bestand'
     LINKDESCR: 'Link omschrijving'
     LINKOPENNEWWIN: 'Openen in nieuw venster of tabblad'
@@ -124,6 +129,9 @@ nl:
     OWNER_WARNING:
       one: 'Bestand "{file}" wordt op {count} plekken gebruikt.'
       other: 'Bestand "{file}" wordt op {count} plekken gebruikt.'
+  SilverStripe\AssetAdmin\Model\ImageEditor:
+    RESIZE_TOO_LARGE: 'Kan niet groter zijn dan bijgesneden beeld ({width} x {height})'
+    SOURCE_TOO_LARGE: 'Overschrijdt de limiet van {limit} megapixels (breedte x hoogte)'
   SilverStripe\CMS\Search\SearchForm:
     FILTERDATEFROM: Vanaf
     FILTERDATETO: Tot
