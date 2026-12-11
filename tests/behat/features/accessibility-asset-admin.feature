@@ -16,15 +16,15 @@ Feature: Accessibility asset-admin
     Then I should see the "Form_fileEditForm" form
     When I click on the "#Form_fileEditForm_Title" element
     And I press the "Shift-Tab" key globally
-    Then the ".nav-tabs .nav-item:nth-of-type(1) .nav-link" element should have focus
+    Then the ".nav-tabs li.nav-item:nth-of-type(1) .nav-link" element should have focus
     And I should see "Filename"
     And I should not see "Who can view this file?"
     When I press the "Right" key globally
-    Then the ".nav-tabs .nav-item:nth-of-type(2) .nav-link" element should have focus
+    Then the ".nav-tabs li.nav-item:nth-of-type(2) .nav-link" element should have focus
     And I should not see "Filename"
     And I should see "Who can view this file?"
     When I press the "Left" key globally
-    Then the ".nav-tabs .nav-item:nth-of-type(1) .nav-link" element should have focus
+    Then the ".nav-tabs li.nav-item:nth-of-type(1) .nav-link" element should have focus
     And I should see "Filename"
     And I should not see "Who can view this file?"
     When I press the "Tab" key globally
