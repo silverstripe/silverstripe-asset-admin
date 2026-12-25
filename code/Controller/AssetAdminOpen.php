@@ -175,6 +175,8 @@ class AssetAdminOpen extends LeftAndMain
                 if (!in_array($sortField, ['title', 'lastEdited']) || !in_array($sortDir, ['asc', 'desc'])) {
                     $this->jsonError(404);
                 }
+                // The request uses camelCase field names, but database columns are case sensitive in some databases
+                $sortField = ucfirst($sortField);
             }
 
             // Sort by folders first, then Title or LstEdited
